@@ -1,4 +1,4 @@
-* `(pexblock.bypass) - Bypass blocking.
+* (pexblock.bypass) - Bypass blocking.
 
 <hr>
 
